@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101511">
+  <title>Chess — The Quiet Square</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="The Quiet Square home">
+      <span class="brand-mark" aria-hidden="true">♞</span>
+      <span>THE QUIET <b>SQUARE</b></span>
+    </a>
+    <span class="top-note"><span class="live-dot"></span> A little room for big ideas</span>
+  </header>
+
+  <main class="layout">
+    <section class="intro">
+      <p class="eyebrow">YOUR NEXT MOVE STARTS HERE</p>
+      <h1>Find your<br><em>quiet square.</em></h1>
+      <p class="intro-copy">A good game is never just about the board. Choose your opponent, settle in, and see where the next move takes you.</p>
+      <div class="mode-picker" role="tablist" aria-label="Game mode">
+        <button class="mode-button active" data-mode="computer" role="tab" aria-selected="true">♟&nbsp; Computer</button>
+        <button class="mode-button" data-mode="local" role="tab" aria-selected="false">♙&nbsp; Pass &amp; play</button>
+        <button class="mode-button" data-mode="online" role="tab" aria-selected="false">↗&nbsp; Play online</button>
+      </div>
+      <section class="setup-card" aria-label="Game options">
+        <div class="setup-topline"><span class="setup-icon">✳</span><span id="setup-heading">A match with the computer</span></div>
+        <label id="level-wrap" class="field-label" for="level-select">CHOOSE YOUR PACE
+          <select id="level-select">
+            <option value="1">Easy · finding your feet</option>
+            <option value="2" selected>Medium · a thoughtful game</option>
+            <option value="3">Hard · bring your best</option>
+          </select>
+        </label>
+        <label id="side-wrap" class="field-label" for="side-select">PLAY AS
+          <select id="side-select">
+            <option value="w">White · move first</option>
+            <option value="b">Black · let the game come to you</option>
+          </select>
+        </label>
+        <div id="online-controls" class="online-controls" hidden>
+          <p>Meet a friend here. Create a room and share your code, or join their room.</p>
+          <button id="host-button" class="outline-button" type="button">Create a room</button>
+          <div class="join-row">
+            <input id="peer-input" type="text" placeholder="Friend's room code" aria-label="Friend's room code" autocomplete="off">
+            <button id="join-button" class="outline-button" type="button">Join</button>
+          </div>
+          <div id="room-info" class="room-info" hidden></div>
+        </div>
+        <button id="new-game" class="new-game-button" type="button"><span>Start a new game</span><span aria-hidden="true">↗</span></button>
+        <p class="setup-footnote" id="setup-footnote">No rush. There’s always another move.</p>
+      </section>
+      <div class="quote-card">
+        <span class="quote-mark">“</span>
+        <p>Chess is the art of analysis.</p>
+        <span class="quote-credit">— Mikhail Botvinnik</span>
+      </div>
+    </section>
+
+    <section class="game-panel" aria-label="Chess game">
+      <div class="game-heading">
+        <div><p class="eyebrow">THE BOARD</p><h2>One move at a time.</h2></div>
+        <button id="flip-board" class="icon-button" type="button" aria-label="Flip board" title="Flip board">⤾</button>
+      </div>
+      <div class="game-card">
+        <div class="player-row opponent-row">
+          <div class="avatar opponent-avatar" aria-hidden="true">♟</div>
+          <div class="player-meta"><strong id="opponent-name">The computer</strong><span id="opponent-detail">Medium · thoughtful</span></div>
+        </div>
+        <div class="board-shell">
+          <div id="board" class="board" role="grid" aria-label="Chess board"></div>
+        </div>
+        <div class="player-row you-row">
+          <div class="avatar you-avatar" aria-hidden="true">♙</div>
+          <div class="player-meta"><strong id="you-name">You</strong><span id="you-detail">White · your move</span></div>
+        </div>
+        <div class="game-footer">
+          <p id="game-status" class="game-status" aria-live="polite"><span class="status-dot"></span> Your move. Take your time.</p>
+          <div class="game-actions">
+            <button id="undo-button" class="text-button" type="button" title="Undo last move">↶ <span>Undo</span></button>
+            <button id="resign-button" class="text-button" type="button">⚑ <span>Resign</span></button>
+          </div>
+        </div>
+      </div>
+      <div class="moves-card">
+        <div class="moves-title"><span>THE GAME SO FAR</span><span id="move-count">0 moves</span></div>
+        <div id="move-list" class="move-list"><span class="empty-moves">Your first move is waiting.</span></div>
+      </div>
+    </section>
+  </main>
+  <footer class="page-footer"><span>Made for the love of the game.</span><span>Take your time. Make it count.</span></footer>
+
+  <dialog id="promotion-dialog" class="promotion-dialog">
+    <form method="dialog">
+      <p>Choose your promotion</p>
+      <div class="promotion-options">
+        <button value="q" aria-label="Promote to queen">♕</button>
+        <button value="r" aria-label="Promote to rook">♖</button>
+        <button value="b" aria-label="Promote to bishop">♗</button>
+        <button value="n" aria-label="Promote to knight">♘</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>
