@@ -1,0 +1,78 @@
+.box{
+    height: 100px;
+    width: 100px;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 5px solid black;
+    text-align: center;
+    font-size: 5em;
+    border-radius: 100%;
+    transition: 0.8s;
+
+}
+#box1{
+    background-color: red;
+    background-image: url("p1.png");
+    background-size: cover
+    ;
+}
+#box1:hover{
+    background-image: url("profile.jpeg");
+    background-size: cover;
+    
+
+}
+#box2{
+    background-color:palevioletred;
+    background-image: url("p2.png");
+    background-size: cover;
+}
+    #box2:hover{
+    background-image: url("profile.jpeg");
+    background-size: cover;
+}
+#box3{
+    background-color: yellow;
+    background-image: url("p3.png");
+    background-size: cover
+    ;
+}
+#box3:hover{
+    background-image: url("profile.jpeg");
+    background-size: cover;}
+#box4{
+    order: 0;
+    background-color: violet;
+    background-image: url("p4.png");
+    background-size: cover
+    ;
+}
+#box4:hover{
+    background-image: url("profile.jpeg");
+    background-size: cover;
+}
+#box5{
+    background-color:blue;
+    background-image: url(p5.png);
+    background-size: cover
+    ;
+}
+
+.container{
+    display: flex;
+    /* justify-content: center; */
+    /* justify-content: end; */
+    /* justify-content: space-around; */
+    /* justify-content: space-between; */
+    /* justify-content: space-evenly; */
+    /* flex-direction: row-reverse; */
+    /* flex-direction: column-reverse; */
+    /* flex-direction: column; */
+    flex-wrap: wrap;
+    gap: 10px;
+
+
+}
+.box:hover{
+    transform:scale(1.2);
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grading System</title>
+</head>
+<body>
+    <h2>Grading System</h2>
+    Enter Marks of a Subject:
+    <input type="Number" name="amarks" id="amarks">
+    <button onclick="grade()"> Grade</button>
+    <p id="result"></p>
+    <script>
+        function grade(){
+            let a=document.getElementById("amarks").value
+            if (a>=90 && a<=100){
+                document.getElementById("result").innerHTML="O"
+            }
+            else if (a>=80 && a<=90){
+                document.getElementById("result").innerHTML="A"
+            }
+            else if (a>=70 && a<=80){
+                document.getElementById("result").innerHTML="B+"
+            }
+            else if (a>=60 && a<=70){
+                document.getElementById("result").innerHTML="B"
+            }
+            else if (a>=40 && a<=60){
+                document.getElementById("result").innerHTML="C"
+
+            }
+            else {
+                document.getElementById("result").innerHTML="F"
+            }
+
+
+        }
+    </script>
+    
+</body>
+</html>

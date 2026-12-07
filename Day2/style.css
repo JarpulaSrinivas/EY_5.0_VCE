@@ -1,0 +1,19 @@
+h1 {
+    background-color: rgb(200, 133, 184);
+    color: white;border-radius: 10px;border: 2px solid #d02727;
+    font-size: 24px;
+    text-align: center;
+    border: 1px solid #0f0101;
+}
+body {
+    background-image: url('image.png');
+    font-family: Arial, sans-serif;
+    background-attachment: fixed;
+    background-size: cover;
+}
+p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #acd9d4;
+    margin: 10px 0;
+}

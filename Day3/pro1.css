@@ -1,0 +1,56 @@
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+    color: #272525;
+}
+
+/* Universal Selector */
+* {
+    margin: 0px; 
+    text-align: center;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif
+    ;
+    box-sizing: border-box;
+    margin: 10px;
+    border-radius:10px black;
+}
+
+/* Element Selector */
+h2 {
+    color: darkblue;
+    background-color: lightgray;
+    padding: 10px;
+    text-align: center;
+    letter-spacing: 10px;
+}
+
+/* Class Selector */
+.student{
+    font-size: 20px;
+    border: 1px double red; 
+    margin: 25px;
+    padding: auto;
+
+
+}
+
+/* Id Selector */
+#special{
+    background-color: orange;
+    font-size: 30px;
+    color: white;
+    text-align: center;
+    border-radius: 5px;
+    margin: 10px;
+    box-shadow: 5px 4.5px 5px rgb(14, 189, 229);
+
+}
+/* Group Selector */
+h1,#special{
+    text-shadow: 10px 10px 10px rgb(14, 30, 34);
+}
+h3{
+    font-size: larger;
+    color:aliceblue
+    border color(srgb red green blue);
+}

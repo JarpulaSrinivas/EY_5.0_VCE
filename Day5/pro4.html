@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Program 4</title>
+    <style>
+        body{
+            background-color: pink;
+            flex-wrap: wrap;
+        }
+        script{
+            background-color:blue;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Fetch Function</h2>
+
+    <script>
+
+        fetch('https://fakestoreapi.com/products')
+        .then(response => response.json())
+        .then(data => {
+
+            for(let std of data)
+            {
+                document.write("<hr>");
+                document.write("<br>TITLE: " + std.title);
+                document.write("<br>PRICE: $" + std.price);
+
+                document.write("<br><br>IMAGE:<br>");
+
+                document.write(
+                    "<img src='" + std.image + "' width='150' height='150'>"
+                );
+
+                document.write("<br><br>");
+            }
+
+        });
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM TAGS</title>
+    <style>
+        .Highlight{
+            background: yellow;
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+    <h1>JAVASCRIPT DOM PRACTICE</h1>
+    <div class="CONTAINER">
+        <h1 id="title">STUDENT DASHBOARD</h1>
+
+        <h2 id="message">welcome student</h2>
+        <input type="text" name="studentName" id="studentName">
+        <button onclick="showname()">SHOW NAME</button>
+        <hr>
+        <div class="card">HTML</div>
+        <div class="card">CSS</div>
+        <div class="card">JAVASCRIPT</div>
+        <div class="card">JAVA</div>
+        <br>
+        <button onclick="Highlightcard()">Highlight Subject</button>
+        <h2>Learning Tasks</h2>
+        <ul>
+            <li>learn html</li>
+            <li>learn css</li>
+            <li>learn javascript</li>
+            <li>practice dom</li>
+        </ul>
+    <button  onclick="CountTasks()">Count Tasks</button>
+<p id="task result"></p>
+    </div>
+    <script>
+        function showname()
+        {
+        let name=document.getElementById("studentName").value;
+        document.getElementById("message").innerHTML="WELCOME    "+ name+"!";
+        }
+        // hightlight 
+        function Hightlightcard()
+        {
+           let cards= document.getElementsByClassName("card");
+           for(let i=0;i<cards.length;i++){
+            cards[i].classList.toggle("Hightlight");
+           }
+        }
+        function CountTasks(){
+            let tasks=document.getElementsByTagName('li');
+            document.getElementById("task result").innerHTML="total tasks: "+tasks.length;
+        }
+    </script>
+</body>
+</html>

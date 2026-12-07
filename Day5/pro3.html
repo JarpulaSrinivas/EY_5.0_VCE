@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>student info</title>
+</head>
+<body>
+    <h2><Mark>STUDENT INFORMATION</MARK></h2>
+    <script>
+        const students=[
+            {
+            id:79,
+            name:"srinu",
+            branch:"csm"
+        },
+        {
+            id:44,
+            name:"akheel",
+            branch:"csm"
+        },
+       {
+            id:73,
+            name:"kishore",
+            branch:"csm"
+        },
+       {
+            id:81,
+            name:"ram",
+            branch:"csm"
+        },
+       {
+            id:83,
+            name:"rizwan",
+            branch:"csm"
+        },
+    ]
+console.log(students)
+document.write("<b>NAME:</b>"+ " "+students[2].name)
+document.write("<br><b>ID:</b>"+ " "+students[2].id)
+document.write("<br><b>BRANCH:</b>"+ " "+students[2].branch)
+//for looping
+
+for(let std of students)
+{
+document.write("<br></br>")
+document.write("<b>NAME:</b>"+std.name)
+document.write("<br><b>ID:</b>"+std.id)
+document.write("<br><b>BRANCH:</b>"+std.branch)
+document.write("<h2>")
+}
+    </script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+.box{
+    background-color: red;
+    text-align: center;
+    margin:10px;
+    padding: 10px;
+}
+.container{
+    display: grid;
+    /* grid-template-columns: 100px 200px 300px 50px; */
+    grid-template-columns: 20% 60%  40% 30% 10%;
+    grid-template-rows: 400px 200px;
+}

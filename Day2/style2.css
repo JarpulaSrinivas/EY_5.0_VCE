@@ -1,0 +1,26 @@
+body{
+    background-color:rgb(192, 207, 212);
+    
+
+}
+h1{
+    background-color:white;
+    border: 1px solid black;
+    padding: 10px;
+}
+h2{
+    background-color: white;
+    border: 1px solid black;
+    padding: 10px;
+}
+h3{
+    background-color: white;
+    border: 1px solid black;
+    padding: 10px;
+
+}
+img{
+    padding: 5px;
+    spacing:5px;
+
+}

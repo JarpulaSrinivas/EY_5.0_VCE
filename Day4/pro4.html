@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>program4</title>
+    <style>
+        body{
+            background-color: pink;
+            text-align: center;
+            width: 100%;
+            height:100%;;
+        }
+        h2{
+            background-color: red;
+            text-align: center;
+            border: 20px black;
+            border-radius: 10px;
+            margin-right: 80px;
+            margin-left: 80px;
+        }
+
+        button{
+            background-color: red;
+            color: white;
+            box-shadow: 2px 2px black;
+            margin:10px
+        }
+        input{
+            border-radius: 10px;
+
+        }
+    </style>
+</head>
+<body>
+    <h2>CALCULATOR</h2>
+    Enter First Number:<br>
+    <input type="number" name="fname" id="fname"><br>
+
+
+    Enter Second Number:<br>
+    <input type="number" name="sname" id="sname"><br>   
+     <button onclick="add()">Add</button>
+    <button onclick="sub()">sub</button>
+    <button onclick="mul()">mul</button>
+    <p id="result"></p>
+
+<h1>ELIGIBILITY CHECKER</h1>
+
+    Enter the Age:<br>
+    <input type="number" name="age"id="age"><br>
+    <button onclick="check()">check</button>
+
+    <p id="display"></p>
+
+
+    <script>
+        function add()
+        {
+            let a=document.getElementById("fname").value
+            let b=document.getElementById("sname").value
+            let c=Number(a)+Number(b)
+            document.getElementById("result").innerHTML = "Addition is: " + c;
+
+        }
+        function sub()
+        {
+            let a=document.getElementById("fname").value
+            let b=document.getElementById("sname").value
+            let c=Number(a)-Number(b)
+            document.getElementById("result").innerHTML = "subtraction is: " + c;
+        }
+        function mul()
+        {
+            let a=document.getElementById("fname").value
+            let b=document.getElementById("sname").value
+            let c=Number(a)*Number(b)
+            document.getElementById("result").innerHTML = "multiplication is: " + c;
+        }
+       function check()
+       {
+        let age=document.getElementById("age").value
+        if(age>=18)
+        {
+        document.getElementById("display").innerHTML="Eligible for voting"
+        }
+        else
+        {
+        document.getElementById("display").innerHTML="Not Eligible for voting"
+    }
+}
+
+    </script>
+</body>
+</html>
